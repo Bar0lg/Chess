@@ -13,6 +13,8 @@ typedef struct{
 
 extern Screen_data_t SC_DATA;
 
-void init_data();
+void init_sc_data();
+void init_sc_assets();
 void makeBoard();
 void drawAll();
+void free_sc_data();
