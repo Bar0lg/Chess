@@ -56,6 +56,14 @@ void make_piece(){
     }
 }
 
+void print_turn(){
+    if (el_game.WHITE_TURN){
+        DrawText("White to move", SC_DATA.SCREEN_WIDTH/3, 20, 25, BLACK);
+    }else {
+        DrawText("Black to move", SC_DATA.SCREEN_WIDTH/3, 20, 25, BLACK);
+    }
+}
+
 
 void free_sc_data(){
     for (int i =0;i<6;i++){
@@ -71,5 +79,6 @@ void drawAll(){
     ClearBackground(GRAY);
     makeBoard();
     make_piece();
+    print_turn();
     EndDrawing();
 }

@@ -3,6 +3,7 @@
 
 //Thanks Sebastian League the piece are uint8 CTTT
 //T is the type and C is the color
+#include <stdbool.h>
 #include <stdint.h>
 typedef enum{
     PIECE_NONE = 0,
@@ -20,7 +21,11 @@ typedef uint8_t piece_t;
 
 typedef struct {
     piece_t board_pieces[8][8];
+    bool WHITE_TURN;
 }Game_t;
+
+
+void clear_board();
 
 //On va faire une game par instance
 extern Game_t el_game;
