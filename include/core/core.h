@@ -19,6 +19,15 @@ typedef enum{
 
 typedef uint8_t piece_t;
 
+typedef uint8_t case_t;
+
+#define NULLCASE  0b11111111
+
+typedef struct {
+    case_t from;
+    case_t to;
+} move_t;
+
 typedef struct {
     piece_t board_pieces[8][8];
     bool WHITE_TURN;
