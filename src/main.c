@@ -16,7 +16,7 @@ Game_t el_game;
 int main(void)
 {
     init_sc_data();
-    InitWindow(SC_DATA.SCREEN_WIDTH,SC_DATA.SCREEN_HEIGHT, "Hello World");
+    InitWindow(SC_DATA.SCREEN_WIDTH,SC_DATA.SCREEN_HEIGHT, "Chess Engine");
     init_sc_assets();
     
     fen_setter("rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq c6 0 2");
